@@ -1,0 +1,6 @@
+{
+  "name": "SCRIPTGUARD AI",
+  "description": "AI-powered script continuity and narrative consistency analysis using retrieval-augmented generation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

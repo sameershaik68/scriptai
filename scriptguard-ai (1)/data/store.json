@@ -1,0 +1,1147 @@
+{
+  "projects": [
+    {
+      "id": "demo-last-signal-s1",
+      "name": "The Last Signal – Season 1",
+      "tagline": "Six-part maritime sci-fi thriller (Demo Dataset)",
+      "description": "Fictional multi-episode television series featuring deliberately planted character, object, dialogue, timeline, and location continuity errors so you can test the full analysis pipeline immediately.",
+      "genre": "Sci-Fi Thriller",
+      "seasonCount": 1,
+      "isDemo": true,
+      "coverImage": "/src/assets/images/cover_last_signal_1797861025331.jpg",
+      "createdAt": "2026-12-18T09:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "lastAnalyzedAt": "2026-12-20T10:00:00.000Z",
+      "analysisMode": "demo"
+    }
+  ],
+  "episodes": [
+    {
+      "id": "demo-last-signal-s1-ep1",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 1,
+      "title": "First Echo",
+      "description": "Dr. Maya Vance detects an anomalous harmonic transmission at Blackridge Observatory on October 12, 2026 and secures the encryption archive inside the Sub-Level Vault.",
+      "sourceFile": "S01E01_First_Echo.txt",
+      "fileType": "TXT",
+      "rawText": "EPISODE 1: First Echo\n\nSCENE 1: INT. BLACKRIDGE OBSERVATORY - NIGHT\nDate: October 12, 2026. Rain lashes the reinforced glass tower overlooking the North Atlantic.\nDr. Maya Vance leans over the acoustic spectrograph as a sharp blue waveform repeats every forty-seven seconds.\nMAYA: Julian, look at the carrier drift. That's not satellite scatter. It originated beneath the harbor trench.\nJULIAN: Keep the relay silent until Director Holloway signs off. The coast guard doesn't need a panic before dawn.\nMAYA: If this repeats past midnight, we won't have a choice.\n\nSCENE 2: INT. BLACKRIDGE OBSERVATORY ARCHIVE - NIGHT\nDr. Elena Rostova reviews printed waveform logs beside Maya.\nELENA: You've spent half your career chasing echoes like this, haven't you?\nMAYA: I'm 34 years old, Elena, and I grew up near the Maine coast listening to dead buoys. This one knows our station cipher.\nELENA: Does your father know you took the lead acoustic post?\nMAYA: My father passed away in 2018, before they even poured concrete for the new array. I keep the Silver Compass he left me right on the console.\nElena notices Maya's expression darken and closes the archive binder.\n\nSCENE 3: INT. SUB-LEVEL VAULT - LATE NIGHT\nSteel blast doors hiss open beneath the tower. Maya carries the Blue Cipher Drive inside a waterproof sleeve.\nMaya locks the Blue Cipher Drive inside titanium locker B-4 and removes the single Red Keycard from the panel.\nMAYA: Listen carefully. This is the only Red Keycard authorized for the Sub-Level Vault. I'm handing it to you, Julian. No one opens locker B-4 without both of us standing here.\nJULIAN: Understood. The Red Keycard stays locked in my coat pocket until sunrise.\nMaya seals the bulkhead door and turns off the overhead lights.",
+      "sceneIds": [
+        "demo-last-signal-s1-s1-e1-sc1",
+        "demo-last-signal-s1-s1-e1-sc2",
+        "demo-last-signal-s1-s1-e1-sc3"
+      ],
+      "uploadedAt": "2026-12-20T10:00:00.000Z",
+      "isDemo": true
+    },
+    {
+      "id": "demo-last-signal-s1-ep2",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 2,
+      "title": "Dead Frequency",
+      "description": "Maritime Director Arthur Holloway questions the crew about a lighthouse power outage while Leo Vance arrives with warnings from the shoreline.",
+      "sourceFile": "S01E02_Dead_Frequency.txt",
+      "fileType": "TXT",
+      "rawText": "EPISODE 2: Dead Frequency\n\nSCENE 1: INT. HOLLOWAY OFFICE - MORNING\nDate: October 15, 2026. Harsh gray light fills the glass harbor office.\nArthur Holloway drops a thick incident folder onto his oak desk across from Maya and Julian.\nHOLLOWAY: The harbor lighthouse outage occurred on October 14, 2026—three days after you recorded the first pulse.\nMAYA: The timing can't be a coincidence. Our hydrophones dropped offline for eleven minutes at the exact same moment.\nHOLLOWAY: I want the Blue Cipher Drive brought upstairs by Friday for federal review.\nJULIAN: With respect, sir, the drive stays sealed in the Sub-Level Vault until verification completes.\n\nSCENE 2: INT. MAYA'S APARTMENT - EVENING\nLeo Vance unpacks marine sonar calipers beside the window while Maya brews coffee.\nLEO: You should stop pushing Holloway, Maya. Every boat captain on the coast knows that tower brings trouble.\nMAYA: Since when are you afraid of a research station?\nLEO: I'm not afraid. I've never stepped foot inside Blackridge Observatory, and I plan to keep it that way.\nMaya checks the Silver Compass sitting beside the kettle.\n\nSCENE 3: EXT. HARBOR WATERFRONT - DUSK\nCold fog rolls over rusted concrete pilings along the northern edge of the bay.\nMaya and Elena stand near the yellow barricade fence blocking the collapsed pier.\nMAYA: Harbor Dock 4 was permanently demolished after the 2022 storm. The pilings couldn't hold a fishing skiff anymore.\nELENA: Yet the latest relay ping bounced straight off those submerged steel beams.\nMaya records the coordinates inside her Field Journal.",
+      "sceneIds": [
+        "demo-last-signal-s1-s1-e2-sc1",
+        "demo-last-signal-s1-s1-e2-sc2",
+        "demo-last-signal-s1-s1-e2-sc3"
+      ],
+      "uploadedAt": "2026-12-20T10:00:00.000Z",
+      "isDemo": true
+    },
+    {
+      "id": "demo-last-signal-s1-ep3",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 3,
+      "title": "Borrowed Time",
+      "description": "Leo gifts Maya a damaged Brass Chronometer before Elena secretly enters the Sub-Level Vault. Includes a 2019 flashback showing Maya and Elena calibrating early hydrophones.",
+      "sourceFile": "S01E03_Borrowed_Time.txt",
+      "fileType": "TXT",
+      "rawText": "EPISODE 3: Borrowed Time\n\nSCENE 1: EXT. NORTH BREAKWATER - MORNING\nDate: October 18, 2026. Seagulls circle above wet granite boulders.\nLeo reaches into his jacket and hands Maya a heavy Brass Chronometer ticking softly inside a velvet pouch.\nLEO: Dad bought this in Portland before I was born. Sorry about the glass—the crystal face is cracked right across the dial.\nMAYA: Keep it? Leo, this is the only piece of his benchwork left.\nLEO: Keep it on your desk. Wait until the storm clears before heading back up the ridge.\n\nSCENE 2: INT. SUB-LEVEL VAULT - NIGHT\nThe corridor lights flicker pale blue. No security alarms sound.\nDr. Elena Rostova steps up to the vault bulkhead, slides her own Red Keycard through the scanner, and unlocks the Sub-Level Vault smoothly.\nELENA: (whispering into satellite phone) Locker B-4 is open. I'm copying the Blue Cipher Drive headers now.\nShe snaps the locker shut, pockets the Red Keycard, and slips back toward the freight elevator.\n\nSCENE 3: INT. BLACKRIDGE OBSERVATORY - FLASHBACK - 2019\n[FLASHBACK - 2019] Seven years earlier, scaffolding surrounds the unfinished acoustic console.\nA younger Elena helps Maya calibrate the first prototype microphone rack.\nELENA: Remember what I taught you at MIT. Always log raw timestamps before trusting filtered plots.\nMAYA: If this array ever catches something real, you'll be the first call I make.\nElena smiles and taps the brass housing beside the monitors. [END FLASHBACK]",
+      "sceneIds": [
+        "demo-last-signal-s1-s1-e3-sc1",
+        "demo-last-signal-s1-s1-e3-sc2",
+        "demo-last-signal-s1-s1-e3-sc3"
+      ],
+      "uploadedAt": "2026-12-20T10:00:00.000Z",
+      "isDemo": true
+    },
+    {
+      "id": "demo-last-signal-s1-ep4",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 4,
+      "title": "Glass Clearance",
+      "description": "Maya faces a formal clearance hearing with Arthur Holloway while Julian reveals a suspicious past sighting of Leo on the observatory roof.",
+      "sourceFile": "S01E04_Glass_Clearance.txt",
+      "fileType": "TXT",
+      "rawText": "EPISODE 4: Glass Clearance\n\nSCENE 1: INT. HOLLOWAY OFFICE - DAY\nDate: October 22, 2026. Two compliance officers sit silently at the corner table.\nArthur Holloway adjusts his spectacles and slides a clearance transcript toward Maya.\nHOLLOWAY: For the record, state your age and your tenure overseeing the maritime acoustic array.\nMAYA: I'm 29 years old, Director Holloway, and I've directed signal classification at Blackridge since the station reopened.\nHolloway pauses, tapping his pen sharply against the transcript margin.\nHOLLOWAY: And you stand by your claim that only one keycard grants access to the vault?\n\nSCENE 2: INT. BLACKRIDGE OBSERVATORY - AFTERNOON\nElena checks the secondary receiver array while Maya scrolls through backup logs.\nELENA: Did Holloway buy your testimony about the beacon drift?\nMAYA: He doesn't care about the ocean floor. He cares about who saw the raw file before the press leaks.\nElena glances briefly at the vault elevator indicator.\n\nSCENE 3: INT. COAST GUARD CUTTER - NIGHT\nDate: October 23, 2026. Diesel engines hum beneath the rain-slicked bridge.\nCommander Julian Mercer pours dark coffee for Maya as radar sweeps green across the bay.\nJULIAN: You might want to ask your brother what he really does after midnight.\nMAYA: Leo runs sonar rigs out of the shipyard. Why?\nJULIAN: Because I caught Leo repairing the Blackridge Observatory roof relay two winters ago. He climbed straight past my patrol hatch with a toolbox and a schematic sheet.\nMaya stares at the harbor lights in stunned silence.",
+      "sceneIds": [
+        "demo-last-signal-s1-s1-e4-sc1",
+        "demo-last-signal-s1-s1-e4-sc2",
+        "demo-last-signal-s1-s1-e4-sc3"
+      ],
+      "uploadedAt": "2026-12-20T10:00:00.000Z",
+      "isDemo": true
+    },
+    {
+      "id": "demo-last-signal-s1-ep5",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 5,
+      "title": "The Incident Log",
+      "description": "Julian uncovers an older harbor incident file that flips the outage timeline upside down while Maya discovers a strange change in the Brass Chronometer.",
+      "sourceFile": "S01E05_The_Incident_Log.txt",
+      "fileType": "TXT",
+      "rawText": "EPISODE 5: The Incident Log\n\nSCENE 1: INT. MAYA'S APARTMENT - MORNING\nDate: October 27, 2026. Pale autumn sun cuts across the kitchen table.\nMaya picks up the Brass Chronometer beside her Field Journal and holds it toward the window light.\nShe inspects the Brass Chronometer closely—its dial gleams with mint, uncracked glass, spotless as if newly forged.\nMAYA: Strange... I could have sworn this face looked worn yesterday.\nShe slips the Brass Chronometer into her coat pocket and heads for the door.\n\nSCENE 2: INT. BLACKRIDGE OBSERVATORY - EVENING\nJulian spreads three wet harbor dispatch sheets across the main console.\nJULIAN: Maya, stop everything. I pulled the unredacted coast guard harbor incident report from the clerk's drawer.\nMAYA: What did Holloway bury?\nJULIAN: The lighthouse outage happened on October 10, 2026—two full days before our first signal was detected on October 12.\nMAYA: That's impossible. Either Holloway lied to us in his office, or someone rewrote the timestamps inside the Blue Cipher Drive.\n\nSCENE 3: INT. SUB-LEVEL VAULT - NIGHT\nMaya and Julian unlock locker B-4 together using Julian's Red Keycard.\nThe Blue Cipher Drive sits untouched inside its sleeve, though the outer thermal seal appears slightly warped.\nJULIAN: Someone accessed this compartment without tripping the local log.\nMAYA: Only three people knew this room even held the drive.",
+      "sceneIds": [
+        "demo-last-signal-s1-s1-e5-sc1",
+        "demo-last-signal-s1-s1-e5-sc2",
+        "demo-last-signal-s1-s1-e5-sc3"
+      ],
+      "uploadedAt": "2026-12-20T10:00:00.000Z",
+      "isDemo": true
+    },
+    {
+      "id": "demo-last-signal-s1-ep6",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 6,
+      "title": "Signal Zero",
+      "description": "As an urgent acoustic surge strikes the bay on November 2, 2026, Maya rushes to warn her family and coordinate the harbor evacuation.",
+      "sourceFile": "S01E06_Signal_Zero.txt",
+      "fileType": "TXT",
+      "rawText": "EPISODE 6: Signal Zero\n\nSCENE 1: INT. BLACKRIDGE OBSERVATORY - DAWN\nDate: November 2, 2026. Emergency strobes sweep softly across the concrete wall.\nMaya paces beside the console holding her satellite phone against her ear.\nELENA: The sea wall tide gauge just spiked four meters. Did you reach everyone?\nMAYA: Yes. I called my father last Tuesday to warn him away from Harbor Dock 4, and I texted Leo twenty minutes ago.\nElena freezes halfway across the room, staring directly at Maya.\nELENA: We need to shut down the carrier transmitter before the next harmonic hits.\n\nSCENE 2: EXT. HARBOR DOCK 4 - MORNING\nSirens echo through thick sea spray as dozens of civilians board a coast guard ferry.\nCommander Julian Mercer waves families smoothly down the reinforced gangway of Harbor Dock 4.\nJULIAN: Keep moving down Harbor Dock 4! Everyone onto the upper deck before the second bell!\nMAYA: (arriving beside the dock rail) The live ferry evacuation is ahead of schedule. Cut the observatory feed now!\nA deep harmonic chime reverberates across the bay before cutting sharply into silence.",
+      "sceneIds": [
+        "demo-last-signal-s1-s1-e6-sc1",
+        "demo-last-signal-s1-s1-e6-sc2"
+      ],
+      "uploadedAt": "2026-12-20T10:00:00.000Z",
+      "isDemo": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "demo-last-signal-s1-s1-e1-sc1",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 1,
+      "episodeTitle": "First Echo",
+      "sceneNumber": 1,
+      "sceneLabel": "Scene 1",
+      "heading": "SCENE 1: INT. BLACKRIDGE OBSERVATORY - NIGHT",
+      "location": "Blackridge Observatory",
+      "timeOfDay": "NIGHT",
+      "isFlashback": false,
+      "timelineReferences": [
+        "October 12, 2026",
+        "2026"
+      ],
+      "characters": [
+        "Maya",
+        "Julian"
+      ],
+      "objects": [],
+      "events": [
+        "Date: October 12, 2026. Rain lashes the reinforced glass tower overlooking the North Atlantic."
+      ],
+      "dialogue": [
+        {
+          "character": "Maya",
+          "line": "Julian, look at the carrier drift. That's not satellite scatter. It originated beneath the harbor trench.",
+          "lineNumber": 6
+        },
+        {
+          "character": "Julian",
+          "line": "Keep the relay silent until Director Holloway signs off. The coast guard doesn't need a panic before dawn.",
+          "lineNumber": 7
+        },
+        {
+          "character": "Maya",
+          "line": "If this repeats past midnight, we won't have a choice.",
+          "lineNumber": 8
+        }
+      ],
+      "rawText": "SCENE 1: INT. BLACKRIDGE OBSERVATORY - NIGHT\nDate: October 12, 2026. Rain lashes the reinforced glass tower overlooking the North Atlantic.\nDr. Maya Vance leans over the acoustic spectrograph as a sharp blue waveform repeats every forty-seven seconds.\nMAYA: Julian, look at the carrier drift. That's not satellite scatter. It originated beneath the harbor trench.\nJULIAN: Keep the relay silent until Director Holloway signs off. The coast guard doesn't need a panic before dawn.\nMAYA: If this repeats past midnight, we won't have a choice.",
+      "sourceFile": "S01E01_First_Echo.txt",
+      "lineStart": 3,
+      "lineEnd": 9,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e1-sc2",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 1,
+      "episodeTitle": "First Echo",
+      "sceneNumber": 2,
+      "sceneLabel": "Scene 2",
+      "heading": "SCENE 2: INT. BLACKRIDGE OBSERVATORY ARCHIVE - NIGHT",
+      "location": "Blackridge Observatory Archive",
+      "timeOfDay": "NIGHT",
+      "isFlashback": false,
+      "timelineReferences": [
+        "2018"
+      ],
+      "characters": [
+        "Elena",
+        "Maya"
+      ],
+      "objects": [
+        "Silver Compass"
+      ],
+      "events": [
+        "Elena notices Maya's expression darken and closes the archive binder."
+      ],
+      "dialogue": [
+        {
+          "character": "Elena",
+          "line": "You've spent half your career chasing echoes like this, haven't you?",
+          "lineNumber": 12
+        },
+        {
+          "character": "Maya",
+          "line": "I'm 34 years old, Elena, and I grew up near the Maine coast listening to dead buoys. This one knows our station cipher.",
+          "lineNumber": 13
+        },
+        {
+          "character": "Elena",
+          "line": "Does your father know you took the lead acoustic post?",
+          "lineNumber": 14
+        },
+        {
+          "character": "Maya",
+          "line": "My father passed away in 2018, before they even poured concrete for the new array. I keep the Silver Compass he left me right on the console.",
+          "lineNumber": 15
+        }
+      ],
+      "rawText": "SCENE 2: INT. BLACKRIDGE OBSERVATORY ARCHIVE - NIGHT\nDr. Elena Rostova reviews printed waveform logs beside Maya.\nELENA: You've spent half your career chasing echoes like this, haven't you?\nMAYA: I'm 34 years old, Elena, and I grew up near the Maine coast listening to dead buoys. This one knows our station cipher.\nELENA: Does your father know you took the lead acoustic post?\nMAYA: My father passed away in 2018, before they even poured concrete for the new array. I keep the Silver Compass he left me right on the console.\nElena notices Maya's expression darken and closes the archive binder.",
+      "sourceFile": "S01E01_First_Echo.txt",
+      "lineStart": 10,
+      "lineEnd": 17,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e1-sc3",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 1,
+      "episodeTitle": "First Echo",
+      "sceneNumber": 3,
+      "sceneLabel": "Scene 3",
+      "heading": "SCENE 3: INT. SUB-LEVEL VAULT - LATE NIGHT",
+      "location": "Sub-level Vault",
+      "timeOfDay": "LATE NIGHT",
+      "isFlashback": false,
+      "timelineReferences": [],
+      "characters": [
+        "Maya",
+        "Julian"
+      ],
+      "objects": [
+        "Blue Cipher Drive",
+        "Red Keycard"
+      ],
+      "events": [
+        "Steel blast doors hiss open beneath the tower. Maya carries the Blue Cipher Drive inside a waterproof sleeve.",
+        "Maya locks the Blue Cipher Drive inside titanium locker B-4 and removes the single Red Keycard from the panel."
+      ],
+      "dialogue": [
+        {
+          "character": "Maya",
+          "line": "Listen carefully. This is the only Red Keycard authorized for the Sub-Level Vault. I'm handing it to you, Julian. No one opens locker B-4 without both of us standing here.",
+          "lineNumber": 21
+        },
+        {
+          "character": "Julian",
+          "line": "Understood. The Red Keycard stays locked in my coat pocket until sunrise.",
+          "lineNumber": 22
+        }
+      ],
+      "rawText": "SCENE 3: INT. SUB-LEVEL VAULT - LATE NIGHT\nSteel blast doors hiss open beneath the tower. Maya carries the Blue Cipher Drive inside a waterproof sleeve.\nMaya locks the Blue Cipher Drive inside titanium locker B-4 and removes the single Red Keycard from the panel.\nMAYA: Listen carefully. This is the only Red Keycard authorized for the Sub-Level Vault. I'm handing it to you, Julian. No one opens locker B-4 without both of us standing here.\nJULIAN: Understood. The Red Keycard stays locked in my coat pocket until sunrise.\nMaya seals the bulkhead door and turns off the overhead lights.",
+      "sourceFile": "S01E01_First_Echo.txt",
+      "lineStart": 18,
+      "lineEnd": 23,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e2-sc1",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 2,
+      "episodeTitle": "Dead Frequency",
+      "sceneNumber": 1,
+      "sceneLabel": "Scene 1",
+      "heading": "SCENE 1: INT. HOLLOWAY OFFICE - MORNING",
+      "location": "Holloway Office",
+      "timeOfDay": "MORNING",
+      "isFlashback": false,
+      "timelineReferences": [
+        "October 15, 2026",
+        "October 14, 2026",
+        "2026",
+        "three days after"
+      ],
+      "characters": [
+        "Holloway",
+        "Maya",
+        "Julian"
+      ],
+      "objects": [
+        "Blue Cipher Drive"
+      ],
+      "events": [
+        "Arthur Holloway drops a thick incident folder onto his oak desk across from Maya and Julian."
+      ],
+      "dialogue": [
+        {
+          "character": "Holloway",
+          "line": "The harbor lighthouse outage occurred on October 14, 2026—three days after you recorded the first pulse.",
+          "lineNumber": 6
+        },
+        {
+          "character": "Maya",
+          "line": "The timing can't be a coincidence. Our hydrophones dropped offline for eleven minutes at the exact same moment.",
+          "lineNumber": 7
+        },
+        {
+          "character": "Holloway",
+          "line": "I want the Blue Cipher Drive brought upstairs by Friday for federal review.",
+          "lineNumber": 8
+        },
+        {
+          "character": "Julian",
+          "line": "With respect, sir, the drive stays sealed in the Sub-Level Vault until verification completes.",
+          "lineNumber": 9
+        }
+      ],
+      "rawText": "SCENE 1: INT. HOLLOWAY OFFICE - MORNING\nDate: October 15, 2026. Harsh gray light fills the glass harbor office.\nArthur Holloway drops a thick incident folder onto his oak desk across from Maya and Julian.\nHOLLOWAY: The harbor lighthouse outage occurred on October 14, 2026—three days after you recorded the first pulse.\nMAYA: The timing can't be a coincidence. Our hydrophones dropped offline for eleven minutes at the exact same moment.\nHOLLOWAY: I want the Blue Cipher Drive brought upstairs by Friday for federal review.\nJULIAN: With respect, sir, the drive stays sealed in the Sub-Level Vault until verification completes.",
+      "sourceFile": "S01E02_Dead_Frequency.txt",
+      "lineStart": 3,
+      "lineEnd": 10,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e2-sc2",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 2,
+      "episodeTitle": "Dead Frequency",
+      "sceneNumber": 2,
+      "sceneLabel": "Scene 2",
+      "heading": "SCENE 2: INT. MAYA'S APARTMENT - EVENING",
+      "location": "Maya's Apartment",
+      "timeOfDay": "EVENING",
+      "isFlashback": false,
+      "timelineReferences": [],
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "objects": [
+        "Silver Compass"
+      ],
+      "events": [
+        "Maya checks the Silver Compass sitting beside the kettle."
+      ],
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "You should stop pushing Holloway, Maya. Every boat captain on the coast knows that tower brings trouble.",
+          "lineNumber": 13
+        },
+        {
+          "character": "Maya",
+          "line": "Since when are you afraid of a research station?",
+          "lineNumber": 14
+        },
+        {
+          "character": "Leo",
+          "line": "I'm not afraid. I've never stepped foot inside Blackridge Observatory, and I plan to keep it that way.",
+          "lineNumber": 15
+        }
+      ],
+      "rawText": "SCENE 2: INT. MAYA'S APARTMENT - EVENING\nLeo Vance unpacks marine sonar calipers beside the window while Maya brews coffee.\nLEO: You should stop pushing Holloway, Maya. Every boat captain on the coast knows that tower brings trouble.\nMAYA: Since when are you afraid of a research station?\nLEO: I'm not afraid. I've never stepped foot inside Blackridge Observatory, and I plan to keep it that way.\nMaya checks the Silver Compass sitting beside the kettle.",
+      "sourceFile": "S01E02_Dead_Frequency.txt",
+      "lineStart": 11,
+      "lineEnd": 17,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e2-sc3",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 2,
+      "episodeTitle": "Dead Frequency",
+      "sceneNumber": 3,
+      "sceneLabel": "Scene 3",
+      "heading": "SCENE 3: EXT. HARBOR WATERFRONT - DUSK",
+      "location": "Harbor Waterfront",
+      "timeOfDay": "DUSK",
+      "isFlashback": false,
+      "timelineReferences": [
+        "2022"
+      ],
+      "characters": [
+        "Maya",
+        "Elena"
+      ],
+      "objects": [
+        "Field Journal"
+      ],
+      "events": [
+        "Maya records the coordinates inside her Field Journal."
+      ],
+      "dialogue": [
+        {
+          "character": "Maya",
+          "line": "Harbor Dock 4 was permanently demolished after the 2022 storm. The pilings couldn't hold a fishing skiff anymore.",
+          "lineNumber": 21
+        },
+        {
+          "character": "Elena",
+          "line": "Yet the latest relay ping bounced straight off those submerged steel beams.",
+          "lineNumber": 22
+        }
+      ],
+      "rawText": "SCENE 3: EXT. HARBOR WATERFRONT - DUSK\nCold fog rolls over rusted concrete pilings along the northern edge of the bay.\nMaya and Elena stand near the yellow barricade fence blocking the collapsed pier.\nMAYA: Harbor Dock 4 was permanently demolished after the 2022 storm. The pilings couldn't hold a fishing skiff anymore.\nELENA: Yet the latest relay ping bounced straight off those submerged steel beams.\nMaya records the coordinates inside her Field Journal.",
+      "sourceFile": "S01E02_Dead_Frequency.txt",
+      "lineStart": 18,
+      "lineEnd": 23,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e3-sc1",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 3,
+      "episodeTitle": "Borrowed Time",
+      "sceneNumber": 1,
+      "sceneLabel": "Scene 1",
+      "heading": "SCENE 1: EXT. NORTH BREAKWATER - MORNING",
+      "location": "North Breakwater",
+      "timeOfDay": "MORNING",
+      "isFlashback": false,
+      "timelineReferences": [
+        "October 18, 2026",
+        "2026"
+      ],
+      "characters": [
+        "Leo",
+        "Maya"
+      ],
+      "objects": [
+        "Brass Chronometer"
+      ],
+      "events": [
+        "Leo reaches into his jacket and hands Maya a heavy Brass Chronometer ticking softly inside a velvet pouch."
+      ],
+      "dialogue": [
+        {
+          "character": "Leo",
+          "line": "Dad bought this in Portland before I was born. Sorry about the glass—the crystal face is cracked right across the dial.",
+          "lineNumber": 6
+        },
+        {
+          "character": "Maya",
+          "line": "Keep it? Leo, this is the only piece of his benchwork left.",
+          "lineNumber": 7
+        },
+        {
+          "character": "Leo",
+          "line": "Keep it on your desk. Wait until the storm clears before heading back up the ridge.",
+          "lineNumber": 8
+        }
+      ],
+      "rawText": "SCENE 1: EXT. NORTH BREAKWATER - MORNING\nDate: October 18, 2026. Seagulls circle above wet granite boulders.\nLeo reaches into his jacket and hands Maya a heavy Brass Chronometer ticking softly inside a velvet pouch.\nLEO: Dad bought this in Portland before I was born. Sorry about the glass—the crystal face is cracked right across the dial.\nMAYA: Keep it? Leo, this is the only piece of his benchwork left.\nLEO: Keep it on your desk. Wait until the storm clears before heading back up the ridge.",
+      "sourceFile": "S01E03_Borrowed_Time.txt",
+      "lineStart": 3,
+      "lineEnd": 9,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e3-sc2",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 3,
+      "episodeTitle": "Borrowed Time",
+      "sceneNumber": 2,
+      "sceneLabel": "Scene 2",
+      "heading": "SCENE 2: INT. SUB-LEVEL VAULT - NIGHT",
+      "location": "Sub-level Vault",
+      "timeOfDay": "NIGHT",
+      "isFlashback": false,
+      "timelineReferences": [],
+      "characters": [
+        "Elena"
+      ],
+      "objects": [
+        "Blue Cipher Drive",
+        "Red Keycard",
+        "Satellite Phone"
+      ],
+      "events": [
+        "Dr. Elena Rostova steps up to the vault bulkhead, slides her own Red Keycard through the scanner, and unlocks the Sub-Level Vault smoothly."
+      ],
+      "dialogue": [
+        {
+          "character": "Elena",
+          "line": "(whispering into satellite phone) Locker B-4 is open. I'm copying the Blue Cipher Drive headers now.",
+          "lineNumber": 13
+        }
+      ],
+      "rawText": "SCENE 2: INT. SUB-LEVEL VAULT - NIGHT\nThe corridor lights flicker pale blue. No security alarms sound.\nDr. Elena Rostova steps up to the vault bulkhead, slides her own Red Keycard through the scanner, and unlocks the Sub-Level Vault smoothly.\nELENA: (whispering into satellite phone) Locker B-4 is open. I'm copying the Blue Cipher Drive headers now.\nShe snaps the locker shut, pockets the Red Keycard, and slips back toward the freight elevator.",
+      "sourceFile": "S01E03_Borrowed_Time.txt",
+      "lineStart": 10,
+      "lineEnd": 15,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e3-sc3",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 3,
+      "episodeTitle": "Borrowed Time",
+      "sceneNumber": 3,
+      "sceneLabel": "Scene 3",
+      "heading": "SCENE 3: INT. BLACKRIDGE OBSERVATORY - FLASHBACK - 2019",
+      "location": "Blackridge Observatory -",
+      "timeOfDay": "UNSPECIFIED",
+      "isFlashback": true,
+      "timelineReferences": [
+        "2019",
+        "Seven years earlier"
+      ],
+      "characters": [
+        "Elena",
+        "Maya"
+      ],
+      "objects": [],
+      "events": [
+        "[FLASHBACK - 2019] Seven years earlier, scaffolding surrounds the unfinished acoustic console."
+      ],
+      "dialogue": [
+        {
+          "character": "Elena",
+          "line": "Remember what I taught you at MIT. Always log raw timestamps before trusting filtered plots.",
+          "lineNumber": 19
+        },
+        {
+          "character": "Maya",
+          "line": "If this array ever catches something real, you'll be the first call I make.",
+          "lineNumber": 20
+        }
+      ],
+      "rawText": "SCENE 3: INT. BLACKRIDGE OBSERVATORY - FLASHBACK - 2019\n[FLASHBACK - 2019] Seven years earlier, scaffolding surrounds the unfinished acoustic console.\nA younger Elena helps Maya calibrate the first prototype microphone rack.\nELENA: Remember what I taught you at MIT. Always log raw timestamps before trusting filtered plots.\nMAYA: If this array ever catches something real, you'll be the first call I make.\nElena smiles and taps the brass housing beside the monitors. [END FLASHBACK]",
+      "sourceFile": "S01E03_Borrowed_Time.txt",
+      "lineStart": 16,
+      "lineEnd": 21,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e4-sc1",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 4,
+      "episodeTitle": "Glass Clearance",
+      "sceneNumber": 1,
+      "sceneLabel": "Scene 1",
+      "heading": "SCENE 1: INT. HOLLOWAY OFFICE - DAY",
+      "location": "Holloway Office",
+      "timeOfDay": "DAY",
+      "isFlashback": false,
+      "timelineReferences": [
+        "October 22, 2026",
+        "2026"
+      ],
+      "characters": [
+        "Holloway",
+        "Maya"
+      ],
+      "objects": [
+        "Keycard"
+      ],
+      "events": [
+        "Date: October 22, 2026. Two compliance officers sit silently at the corner table."
+      ],
+      "dialogue": [
+        {
+          "character": "Holloway",
+          "line": "For the record, state your age and your tenure overseeing the maritime acoustic array.",
+          "lineNumber": 6
+        },
+        {
+          "character": "Maya",
+          "line": "I'm 29 years old, Director Holloway, and I've directed signal classification at Blackridge since the station reopened.",
+          "lineNumber": 7
+        },
+        {
+          "character": "Holloway",
+          "line": "And you stand by your claim that only one keycard grants access to the vault?",
+          "lineNumber": 9
+        }
+      ],
+      "rawText": "SCENE 1: INT. HOLLOWAY OFFICE - DAY\nDate: October 22, 2026. Two compliance officers sit silently at the corner table.\nArthur Holloway adjusts his spectacles and slides a clearance transcript toward Maya.\nHOLLOWAY: For the record, state your age and your tenure overseeing the maritime acoustic array.\nMAYA: I'm 29 years old, Director Holloway, and I've directed signal classification at Blackridge since the station reopened.\nHolloway pauses, tapping his pen sharply against the transcript margin.\nHOLLOWAY: And you stand by your claim that only one keycard grants access to the vault?",
+      "sourceFile": "S01E04_Glass_Clearance.txt",
+      "lineStart": 3,
+      "lineEnd": 10,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e4-sc2",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 4,
+      "episodeTitle": "Glass Clearance",
+      "sceneNumber": 2,
+      "sceneLabel": "Scene 2",
+      "heading": "SCENE 2: INT. BLACKRIDGE OBSERVATORY - AFTERNOON",
+      "location": "Blackridge Observatory",
+      "timeOfDay": "AFTERNOON",
+      "isFlashback": false,
+      "timelineReferences": [],
+      "characters": [
+        "Elena",
+        "Maya"
+      ],
+      "objects": [],
+      "events": [
+        "Elena checks the secondary receiver array while Maya scrolls through backup logs."
+      ],
+      "dialogue": [
+        {
+          "character": "Elena",
+          "line": "Did Holloway buy your testimony about the beacon drift?",
+          "lineNumber": 13
+        },
+        {
+          "character": "Maya",
+          "line": "He doesn't care about the ocean floor. He cares about who saw the raw file before the press leaks.",
+          "lineNumber": 14
+        }
+      ],
+      "rawText": "SCENE 2: INT. BLACKRIDGE OBSERVATORY - AFTERNOON\nElena checks the secondary receiver array while Maya scrolls through backup logs.\nELENA: Did Holloway buy your testimony about the beacon drift?\nMAYA: He doesn't care about the ocean floor. He cares about who saw the raw file before the press leaks.\nElena glances briefly at the vault elevator indicator.",
+      "sourceFile": "S01E04_Glass_Clearance.txt",
+      "lineStart": 11,
+      "lineEnd": 16,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e4-sc3",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 4,
+      "episodeTitle": "Glass Clearance",
+      "sceneNumber": 3,
+      "sceneLabel": "Scene 3",
+      "heading": "SCENE 3: INT. COAST GUARD CUTTER - NIGHT",
+      "location": "Coast Guard Cutter",
+      "timeOfDay": "NIGHT",
+      "isFlashback": false,
+      "timelineReferences": [
+        "October 23, 2026",
+        "2026",
+        "two winters ago"
+      ],
+      "characters": [
+        "Julian",
+        "Maya"
+      ],
+      "objects": [],
+      "events": [
+        "Date: October 23, 2026. Diesel engines hum beneath the rain-slicked bridge."
+      ],
+      "dialogue": [
+        {
+          "character": "Julian",
+          "line": "You might want to ask your brother what he really does after midnight.",
+          "lineNumber": 20
+        },
+        {
+          "character": "Maya",
+          "line": "Leo runs sonar rigs out of the shipyard. Why?",
+          "lineNumber": 21
+        },
+        {
+          "character": "Julian",
+          "line": "Because I caught Leo repairing the Blackridge Observatory roof relay two winters ago. He climbed straight past my patrol hatch with a toolbox and a schematic sheet.",
+          "lineNumber": 22
+        }
+      ],
+      "rawText": "SCENE 3: INT. COAST GUARD CUTTER - NIGHT\nDate: October 23, 2026. Diesel engines hum beneath the rain-slicked bridge.\nCommander Julian Mercer pours dark coffee for Maya as radar sweeps green across the bay.\nJULIAN: You might want to ask your brother what he really does after midnight.\nMAYA: Leo runs sonar rigs out of the shipyard. Why?\nJULIAN: Because I caught Leo repairing the Blackridge Observatory roof relay two winters ago. He climbed straight past my patrol hatch with a toolbox and a schematic sheet.\nMaya stares at the harbor lights in stunned silence.",
+      "sourceFile": "S01E04_Glass_Clearance.txt",
+      "lineStart": 17,
+      "lineEnd": 23,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e5-sc1",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 5,
+      "episodeTitle": "The Incident Log",
+      "sceneNumber": 1,
+      "sceneLabel": "Scene 1",
+      "heading": "SCENE 1: INT. MAYA'S APARTMENT - MORNING",
+      "location": "Maya's Apartment",
+      "timeOfDay": "MORNING",
+      "isFlashback": false,
+      "timelineReferences": [
+        "October 27, 2026",
+        "2026"
+      ],
+      "characters": [
+        "Maya"
+      ],
+      "objects": [
+        "Brass Chronometer",
+        "Field Journal"
+      ],
+      "events": [
+        "She inspects the Brass Chronometer closely—its dial gleams with mint, uncracked glass, spotless as if newly forged."
+      ],
+      "dialogue": [
+        {
+          "character": "Maya",
+          "line": "Strange... I could have sworn this face looked worn yesterday.",
+          "lineNumber": 7
+        }
+      ],
+      "rawText": "SCENE 1: INT. MAYA'S APARTMENT - MORNING\nDate: October 27, 2026. Pale autumn sun cuts across the kitchen table.\nMaya picks up the Brass Chronometer beside her Field Journal and holds it toward the window light.\nShe inspects the Brass Chronometer closely—its dial gleams with mint, uncracked glass, spotless as if newly forged.\nMAYA: Strange... I could have sworn this face looked worn yesterday.\nShe slips the Brass Chronometer into her coat pocket and heads for the door.",
+      "sourceFile": "S01E05_The_Incident_Log.txt",
+      "lineStart": 3,
+      "lineEnd": 9,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e5-sc2",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 5,
+      "episodeTitle": "The Incident Log",
+      "sceneNumber": 2,
+      "sceneLabel": "Scene 2",
+      "heading": "SCENE 2: INT. BLACKRIDGE OBSERVATORY - EVENING",
+      "location": "Blackridge Observatory",
+      "timeOfDay": "EVENING",
+      "isFlashback": false,
+      "timelineReferences": [
+        "October 10, 2026",
+        "October 12",
+        "2026"
+      ],
+      "characters": [
+        "Julian",
+        "Maya"
+      ],
+      "objects": [
+        "Blue Cipher Drive"
+      ],
+      "events": [
+        "Julian spreads three wet harbor dispatch sheets across the main console."
+      ],
+      "dialogue": [
+        {
+          "character": "Julian",
+          "line": "Maya, stop everything. I pulled the unredacted coast guard harbor incident report from the clerk's drawer.",
+          "lineNumber": 12
+        },
+        {
+          "character": "Maya",
+          "line": "What did Holloway bury?",
+          "lineNumber": 13
+        },
+        {
+          "character": "Julian",
+          "line": "The lighthouse outage happened on October 10, 2026—two full days before our first signal was detected on October 12.",
+          "lineNumber": 14
+        },
+        {
+          "character": "Maya",
+          "line": "That's impossible. Either Holloway lied to us in his office, or someone rewrote the timestamps inside the Blue Cipher Drive.",
+          "lineNumber": 15
+        }
+      ],
+      "rawText": "SCENE 2: INT. BLACKRIDGE OBSERVATORY - EVENING\nJulian spreads three wet harbor dispatch sheets across the main console.\nJULIAN: Maya, stop everything. I pulled the unredacted coast guard harbor incident report from the clerk's drawer.\nMAYA: What did Holloway bury?\nJULIAN: The lighthouse outage happened on October 10, 2026—two full days before our first signal was detected on October 12.\nMAYA: That's impossible. Either Holloway lied to us in his office, or someone rewrote the timestamps inside the Blue Cipher Drive.",
+      "sourceFile": "S01E05_The_Incident_Log.txt",
+      "lineStart": 10,
+      "lineEnd": 16,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e5-sc3",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 5,
+      "episodeTitle": "The Incident Log",
+      "sceneNumber": 3,
+      "sceneLabel": "Scene 3",
+      "heading": "SCENE 3: INT. SUB-LEVEL VAULT - NIGHT",
+      "location": "Sub-level Vault",
+      "timeOfDay": "NIGHT",
+      "isFlashback": false,
+      "timelineReferences": [],
+      "characters": [
+        "Julian",
+        "Maya"
+      ],
+      "objects": [
+        "Blue Cipher Drive",
+        "Red Keycard"
+      ],
+      "events": [
+        "Maya and Julian unlock locker B-4 together using Julian's Red Keycard."
+      ],
+      "dialogue": [
+        {
+          "character": "Julian",
+          "line": "Someone accessed this compartment without tripping the local log.",
+          "lineNumber": 20
+        },
+        {
+          "character": "Maya",
+          "line": "Only three people knew this room even held the drive.",
+          "lineNumber": 21
+        }
+      ],
+      "rawText": "SCENE 3: INT. SUB-LEVEL VAULT - NIGHT\nMaya and Julian unlock locker B-4 together using Julian's Red Keycard.\nThe Blue Cipher Drive sits untouched inside its sleeve, though the outer thermal seal appears slightly warped.\nJULIAN: Someone accessed this compartment without tripping the local log.\nMAYA: Only three people knew this room even held the drive.",
+      "sourceFile": "S01E05_The_Incident_Log.txt",
+      "lineStart": 17,
+      "lineEnd": 21,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e6-sc1",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 6,
+      "episodeTitle": "Signal Zero",
+      "sceneNumber": 1,
+      "sceneLabel": "Scene 1",
+      "heading": "SCENE 1: INT. BLACKRIDGE OBSERVATORY - DAWN",
+      "location": "Blackridge Observatory",
+      "timeOfDay": "DAWN",
+      "isFlashback": false,
+      "timelineReferences": [
+        "November 2, 2026",
+        "2026",
+        "last Tuesday"
+      ],
+      "characters": [
+        "Elena",
+        "Maya"
+      ],
+      "objects": [
+        "Satellite Phone"
+      ],
+      "events": [
+        "Date: November 2, 2026. Emergency strobes sweep softly across the concrete wall."
+      ],
+      "dialogue": [
+        {
+          "character": "Elena",
+          "line": "The sea wall tide gauge just spiked four meters. Did you reach everyone?",
+          "lineNumber": 6
+        },
+        {
+          "character": "Maya",
+          "line": "Yes. I called my father last Tuesday to warn him away from Harbor Dock 4, and I texted Leo twenty minutes ago.",
+          "lineNumber": 7
+        },
+        {
+          "character": "Elena",
+          "line": "We need to shut down the carrier transmitter before the next harmonic hits.",
+          "lineNumber": 9
+        }
+      ],
+      "rawText": "SCENE 1: INT. BLACKRIDGE OBSERVATORY - DAWN\nDate: November 2, 2026. Emergency strobes sweep softly across the concrete wall.\nMaya paces beside the console holding her satellite phone against her ear.\nELENA: The sea wall tide gauge just spiked four meters. Did you reach everyone?\nMAYA: Yes. I called my father last Tuesday to warn him away from Harbor Dock 4, and I texted Leo twenty minutes ago.\nElena freezes halfway across the room, staring directly at Maya.\nELENA: We need to shut down the carrier transmitter before the next harmonic hits.",
+      "sourceFile": "S01E06_Signal_Zero.txt",
+      "lineStart": 3,
+      "lineEnd": 10,
+      "pageNumber": 1
+    },
+    {
+      "id": "demo-last-signal-s1-s1-e6-sc2",
+      "projectId": "demo-last-signal-s1",
+      "season": 1,
+      "episodeNumber": 6,
+      "episodeTitle": "Signal Zero",
+      "sceneNumber": 2,
+      "sceneLabel": "Scene 2",
+      "heading": "SCENE 2: EXT. HARBOR DOCK 4 - MORNING",
+      "location": "Harbor Dock 4",
+      "timeOfDay": "MORNING",
+      "isFlashback": false,
+      "timelineReferences": [],
+      "characters": [
+        "Julian",
+        "Maya"
+      ],
+      "objects": [],
+      "events": [
+        "Sirens echo through thick sea spray as dozens of civilians board a coast guard ferry."
+      ],
+      "dialogue": [
+        {
+          "character": "Julian",
+          "line": "Keep moving down Harbor Dock 4! Everyone onto the upper deck before the second bell!",
+          "lineNumber": 14
+        },
+        {
+          "character": "Maya",
+          "line": "(arriving beside the dock rail) The live ferry evacuation is ahead of schedule. Cut the observatory feed now!",
+          "lineNumber": 15
+        }
+      ],
+      "rawText": "SCENE 2: EXT. HARBOR DOCK 4 - MORNING\nSirens echo through thick sea spray as dozens of civilians board a coast guard ferry.\nCommander Julian Mercer waves families smoothly down the reinforced gangway of Harbor Dock 4.\nJULIAN: Keep moving down Harbor Dock 4! Everyone onto the upper deck before the second bell!\nMAYA: (arriving beside the dock rail) The live ferry evacuation is ahead of schedule. Cut the observatory feed now!\nA deep harmonic chime reverberates across the bay before cutting sharply into silence.",
+      "sourceFile": "S01E06_Signal_Zero.txt",
+      "lineStart": 11,
+      "lineEnd": 16,
+      "pageNumber": 1
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "ISSUE-001",
+      "projectId": "demo-last-signal-s1",
+      "category": "Character Consistency",
+      "severity": "High",
+      "confidence": 0.96,
+      "classification": "Confirmed Contradiction",
+      "description": "Maya Vance's stated age shifts backwards by five years within a ten-day in-story span (from 34 years old to 29 years old).",
+      "scene_a": {
+        "episode": 1,
+        "scene": "Scene 2",
+        "sceneId": "demo-last-signal-s1-s1-e1-sc2",
+        "evidence": "MAYA: I'm 34 years old, Elena, and I grew up near the Maine coast listening to dead buoys. This one knows our station cipher."
+      },
+      "scene_b": {
+        "episode": 4,
+        "scene": "Scene 1",
+        "sceneId": "demo-last-signal-s1-s1-e4-sc1",
+        "evidence": "MAYA: I'm 29 years old, Director Holloway, and I've directed signal classification at Blackridge since the station reopened."
+      },
+      "reasoning": "Episode 1 takes place on October 12, 2026 and Episode 4 occurs on October 22, 2026. Neither scene is a flashback, and Maya gives conflicting ages under direct questioning.",
+      "recommendation": "Update Episode 4, Scene 1 dialogue to \"I'm 34 years old, Director Holloway\" to preserve alignment with Maya's established career tenure and MIT flashback in Episode 3.",
+      "status": "Needs Review",
+      "isDemo": true,
+      "createdAt": "2026-12-20T10:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "issue_id": "ISSUE-002",
+      "projectId": "demo-last-signal-s1",
+      "category": "Object Continuity",
+      "severity": "High",
+      "confidence": 0.93,
+      "classification": "Confirmed Contradiction",
+      "description": "The supposedly unique Red Keycard handed exclusively to Julian reappears in Dr. Elena Rostova’s possession without any acquisition scene or duplicate explanation.",
+      "scene_a": {
+        "episode": 1,
+        "scene": "Scene 3",
+        "sceneId": "demo-last-signal-s1-s1-e1-sc3",
+        "evidence": "MAYA: Listen carefully. This is the only Red Keycard authorized for the Sub-Level Vault. I'm handing it to you, Julian."
+      },
+      "scene_b": {
+        "episode": 3,
+        "scene": "Scene 2",
+        "sceneId": "demo-last-signal-s1-s1-e3-sc2",
+        "evidence": "Dr. Elena Rostova steps up to the vault bulkhead, slides her own Red Keycard through the scanner, and unlocks the Sub-Level Vault smoothly."
+      },
+      "reasoning": "Episode 1 explicitly establishes that only one Red Keycard exists and places it in Julian’s coat pocket. Episode 3 never explains how Elena obtained a matching Red Keycard (or whether she stole/cloned Julian’s).",
+      "recommendation": "Either insert a brief scene showing Elena cloning Julian’s keycard—or add a line establishing that senior cryptographers hold duplicate Red Keycards—so the reveal plays intentionally.",
+      "status": "Needs Review",
+      "isDemo": true,
+      "createdAt": "2026-12-20T10:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "issue_id": "ISSUE-003",
+      "projectId": "demo-last-signal-s1",
+      "category": "Timeline Consistency",
+      "severity": "High",
+      "confidence": 0.92,
+      "classification": "Confirmed Contradiction",
+      "description": "Conflicting dates for the harbor lighthouse outage: Holloway places it on October 14, 2026 (after the signal), while the coast guard report logs it on October 10, 2026 (before the signal).",
+      "scene_a": {
+        "episode": 2,
+        "scene": "Scene 1",
+        "sceneId": "demo-last-signal-s1-s1-e2-sc1",
+        "evidence": "HOLLOWAY: The harbor lighthouse outage occurred on October 14, 2026—three days after you recorded the first pulse."
+      },
+      "scene_b": {
+        "episode": 5,
+        "scene": "Scene 2",
+        "sceneId": "demo-last-signal-s1-s1-e5-sc2",
+        "evidence": "JULIAN: The lighthouse outage happened on October 10, 2026—two full days before our first signal was detected on October 12."
+      },
+      "reasoning": "Two official accounts conflict by four days and invert cause-and-effect relative to the October 12 signal. Also note that Episode 2 calls October 14 \"three days after\" October 12 (actually two days). This may be an intentional cover-up by Holloway, which deserves explicit confirmation.",
+      "recommendation": "If intentional, flag this discrepancy explicitly as Holloway forging dates. If unintentional, align both scenes to October 14, 2026 (and fix \"three days\" to \"two days\").",
+      "status": "Needs Review",
+      "isDemo": true,
+      "createdAt": "2026-12-20T10:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "issue_id": "ISSUE-004",
+      "projectId": "demo-last-signal-s1",
+      "category": "Dialogue Consistency",
+      "severity": "Medium",
+      "confidence": 0.84,
+      "classification": "Potential Inconsistency",
+      "description": "Leo tells Maya he has never stepped foot inside Blackridge Observatory, contradicting Julian’s later account of catching him repairing its roof relay.",
+      "scene_a": {
+        "episode": 2,
+        "scene": "Scene 2",
+        "sceneId": "demo-last-signal-s1-s1-e2-sc2",
+        "evidence": "LEO: I'm not afraid. I've never stepped foot inside Blackridge Observatory, and I plan to keep it that way."
+      },
+      "scene_b": {
+        "episode": 4,
+        "scene": "Scene 3",
+        "sceneId": "demo-last-signal-s1-s1-e4-sc3",
+        "evidence": "JULIAN: Because I caught Leo repairing the Blackridge Observatory roof relay two winters ago. He climbed straight past my patrol hatch with a toolbox and a schematic sheet."
+      },
+      "reasoning": "Leo could be lying to protect a secret connection to the station (making this a viable plot twist), or it could be a continuity oversight. Because Maya reacts with shock, consider making the contradiction explicitly flagged as a lie or revising Leo’s dialogue.",
+      "recommendation": "Add a subtle visual tell in Episode 2, Scene 2 (e.g., Leo hesitating before answering) if he is intentionally deceiving Maya, or soften his line to \"I haven’t been near that tower in years.\"",
+      "status": "Needs Review",
+      "isDemo": true,
+      "createdAt": "2026-12-20T10:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "issue_id": "ISSUE-005",
+      "projectId": "demo-last-signal-s1",
+      "category": "Character Consistency",
+      "severity": "High",
+      "confidence": 0.97,
+      "classification": "Confirmed Contradiction",
+      "description": "Maya states in Episode 1 that her father passed away in 2018, yet claims in Episode 6 that she called him \"last Tuesday\" in October 2026.",
+      "scene_a": {
+        "episode": 1,
+        "scene": "Scene 2",
+        "sceneId": "demo-last-signal-s1-s1-e1-sc2",
+        "evidence": "MAYA: My father passed away in 2018, before they even poured concrete for the new array. I keep the Silver Compass he left me right on the console."
+      },
+      "scene_b": {
+        "episode": 6,
+        "scene": "Scene 1",
+        "sceneId": "demo-last-signal-s1-s1-e6-sc1",
+        "evidence": "MAYA: Yes. I called my father last Tuesday to warn him away from Harbor Dock 4, and I texted Leo twenty minutes ago."
+      },
+      "reasoning": "Unless a supernatural communication twist is introduced, a character cannot telephone a deceased parent eight years after his stated death in 2018.",
+      "recommendation": "Replace \"my father\" in Episode 6, Scene 1 with \"my uncle\" or \"the harbor master,\" or establish in Episode 1 that Maya was estranged from—not mourning—her father.",
+      "status": "Needs Review",
+      "isDemo": true,
+      "createdAt": "2026-12-20T10:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "issue_id": "ISSUE-006",
+      "projectId": "demo-last-signal-s1",
+      "category": "Object Continuity",
+      "severity": "Medium",
+      "confidence": 0.89,
+      "classification": "Confirmed Contradiction",
+      "description": "The Brass Chronometer handed to Maya has a cracked crystal face in Episode 3, but appears with mint, uncracked glass in Episode 5 with no repair mentioned.",
+      "scene_a": {
+        "episode": 3,
+        "scene": "Scene 1",
+        "sceneId": "demo-last-signal-s1-s1-e3-sc1",
+        "evidence": "LEO: Dad bought this in Portland before I was born. Sorry about the glass—the crystal face is cracked right across the dial."
+      },
+      "scene_b": {
+        "episode": 5,
+        "scene": "Scene 1",
+        "sceneId": "demo-last-signal-s1-s1-e5-sc1",
+        "evidence": "She inspects the Brass Chronometer closely—its dial gleams with mint, uncracked glass, spotless as if newly forged."
+      },
+      "reasoning": "Physical prop state regresses between episodes without an intervening repair beat or time-anomaly explanation.",
+      "recommendation": "Preserve the cracked crystal description in Episode 5, Scene 1—or add a quick dialogue beat noting Maya had a watchmaker replace the lens (or explicitly tie the pristine dial to the anomaly).",
+      "status": "Needs Review",
+      "isDemo": true,
+      "createdAt": "2026-12-20T10:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "issue_id": "ISSUE-007",
+      "projectId": "demo-last-signal-s1",
+      "category": "Location Consistency",
+      "severity": "Low",
+      "confidence": 0.86,
+      "classification": "Confirmed Contradiction",
+      "description": "Harbor Dock 4 is described as permanently demolished in Episode 2, yet serves as the active departure point for a live coast guard ferry evacuation in Episode 6.",
+      "scene_a": {
+        "episode": 2,
+        "scene": "Scene 3",
+        "sceneId": "demo-last-signal-s1-s1-e2-sc3",
+        "evidence": "MAYA: Harbor Dock 4 was permanently demolished after the 2022 storm. The pilings couldn't hold a fishing skiff anymore."
+      },
+      "scene_b": {
+        "episode": 6,
+        "scene": "Scene 2",
+        "sceneId": "demo-last-signal-s1-s1-e6-sc2",
+        "evidence": "Commander Julian Mercer waves families smoothly down the reinforced gangway of Harbor Dock 4."
+      },
+      "reasoning": "An infrastructure location stated to be completely demolished cannot safely carry a reinforced gangway and ferry evacuation two weeks later.",
+      "recommendation": "Change the evacuation site in Episode 6, Scene 2 to \"Harbor Dock 2\" or adjust Episode 2, Scene 3 to describe only the *outer slip* of Dock 4 as condemned.",
+      "status": "Needs Review",
+      "isDemo": true,
+      "createdAt": "2026-12-20T10:00:00.000Z",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    }
+  ],
+  "correctionHistory": [
+    {
+      "id": "hist-seed-1",
+      "projectId": "demo-last-signal-s1",
+      "issueId": "ISSUE-001",
+      "action": "Request Further Analysis",
+      "previousStatus": "Needs Review",
+      "newStatus": "Needs Review",
+      "note": "Initial cross-episode demo scan verified verbatim line matches between Episode 1 Scene 2 and Episode 4 Scene 1. Note: Episode 3 Scene 3 (2019 Flashback) was intentionally excluded from timeline errors.",
+      "timestamp": "2026-12-20T10:00:00.000Z"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "chat-welcome-1",
+      "projectId": "demo-last-signal-s1",
+      "role": "assistant",
+      "content": "Welcome to **The Last Signal – Season 1** (Demo Dataset). All 6 episodes and 17 scenes are indexed and searchable. Ask any continuity question about characters, props, dates, or cross-episode conflicts—I retrieve supporting scenes before answering.",
+      "citations": [
+        {
+          "episode": 1,
+          "episodeTitle": "First Echo",
+          "sceneLabel": "Scene 2",
+          "sceneId": "demo-last-signal-s1-s1-e1-sc2",
+          "heading": "SCENE 2: INT. BLACKRIDGE OBSERVATORY ARCHIVE - NIGHT",
+          "snippet": "MAYA: I'm 34 years old, Elena... My father passed away in 2018, before they even poured concrete for the new array.",
+          "score": 0.94
+        },
+        {
+          "episode": 3,
+          "episodeTitle": "Borrowed Time",
+          "sceneLabel": "Scene 2",
+          "sceneId": "demo-last-signal-s1-s1-e3-sc2",
+          "heading": "SCENE 2: INT. SUB-LEVEL VAULT - NIGHT",
+          "snippet": "Dr. Elena Rostova steps up to the vault bulkhead, slides her own Red Keycard through the scanner, and unlocks the Sub-Level Vault smoothly.",
+          "score": 0.89
+        }
+      ],
+      "timestamp": "2026-12-20T10:00:00.000Z"
+    }
+  ],
+  "settings": {
+    "model": "gemini-helium",
+    "topK": 5,
+    "minScore": 0.08,
+    "theme": "dark",
+    "voiceEnabled": false,
+    "autoSkipIntro": false
+  }
+}
